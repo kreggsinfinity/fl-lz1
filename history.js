@@ -440,6 +440,15 @@ const PODCAST_HISTORY = [
     "duration_min": 19.88,
     "video_file": "podcast_ep49_20261201_171906.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 50,
+    "topic": "A Cup of Warm Tea and Memories",
+    "date": "2026-12-02T22:44:58.118705",
+    "duration_sec": 1117.7,
+    "duration_min": 18.63,
+    "video_file": "podcast_ep50_20261202_223434.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
