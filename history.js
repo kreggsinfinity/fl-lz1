@@ -449,6 +449,15 @@ const PODCAST_HISTORY = [
     "duration_min": 18.63,
     "video_file": "podcast_ep50_20261202_223434.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 51,
+    "topic": "Mindful Walking Through the Woods",
+    "date": "2026-12-04T02:11:09.276198",
+    "duration_sec": 1288.61,
+    "duration_min": 21.48,
+    "video_file": "podcast_ep51_20261204_015403.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
