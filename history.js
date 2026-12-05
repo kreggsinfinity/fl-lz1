@@ -458,6 +458,15 @@ const PODCAST_HISTORY = [
     "duration_min": 21.48,
     "video_file": "podcast_ep51_20261204_015403.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 52,
+    "topic": "The Gentle Art of 'Slow Sketching': Capturing English Moments Visually",
+    "date": "2026-12-05T09:09:37.891104",
+    "duration_sec": 1087.32,
+    "duration_min": 18.12,
+    "video_file": "podcast_ep52_20261205_085418.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
