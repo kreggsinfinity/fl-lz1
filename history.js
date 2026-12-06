@@ -467,6 +467,15 @@ const PODCAST_HISTORY = [
     "duration_min": 18.12,
     "video_file": "podcast_ep52_20261205_085418.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 53,
+    "topic": "The Healing Power of Patience",
+    "date": "2026-12-06T08:53:20.359365",
+    "duration_sec": 1122.21,
+    "duration_min": 18.7,
+    "video_file": "podcast_ep53_20261206_084058.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
