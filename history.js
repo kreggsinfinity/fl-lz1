@@ -476,6 +476,15 @@ const PODCAST_HISTORY = [
     "duration_min": 18.7,
     "video_file": "podcast_ep53_20261206_084058.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 54,
+    "topic": "The Gentle Art of 'Slow Unfurling': Releasing Thoughts for Clearer English Expression",
+    "date": "2026-12-07T09:48:56.389735",
+    "duration_sec": 1215.74,
+    "duration_min": 20.26,
+    "video_file": "podcast_ep54_20261207_093853.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
