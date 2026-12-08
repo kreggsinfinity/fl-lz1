@@ -485,6 +485,15 @@ const PODCAST_HISTORY = [
     "duration_min": 20.26,
     "video_file": "podcast_ep54_20261207_093853.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 55,
+    "topic": "The Gentle Art of 'Slow Savoring': Tasting the Nuances of English Phrases",
+    "date": "2026-12-08T12:03:57.476888",
+    "duration_sec": 1203.38,
+    "duration_min": 20.06,
+    "video_file": "podcast_ep55_20261208_114604.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
