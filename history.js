@@ -503,6 +503,15 @@ const PODCAST_HISTORY = [
     "duration_min": 18.95,
     "video_file": "podcast_ep56_20261209_123113.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 57,
+    "topic": "The Gentle Art of 'Slow Re-reading': Unlocking Deeper Layers of English Meaning",
+    "date": "2026-12-10T15:27:27.244503",
+    "duration_sec": 1143.65,
+    "duration_min": 19.06,
+    "video_file": "podcast_ep57_20261210_151326.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
