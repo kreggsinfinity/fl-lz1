@@ -521,6 +521,15 @@ const PODCAST_HISTORY = [
     "duration_min": 20.23,
     "video_file": "podcast_ep58_20261211_161411.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 59,
+    "topic": "The Gentle Art of 'Slow Attuning': Harmonizing Your Inner Voice with English Flow",
+    "date": "2026-12-12T15:43:19.720961",
+    "duration_sec": 1156.92,
+    "duration_min": 19.28,
+    "video_file": "podcast_ep59_20261212_152922.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
