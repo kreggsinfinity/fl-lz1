@@ -530,6 +530,15 @@ const PODCAST_HISTORY = [
     "duration_min": 19.28,
     "video_file": "podcast_ep59_20261212_152922.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 60,
+    "topic": "The Gentle Art of 'Slow Appreciating': Finding Joy in English Simplicity",
+    "date": "2026-12-13T14:34:02.106577",
+    "duration_sec": 1187.33,
+    "duration_min": 19.79,
+    "video_file": "podcast_ep60_20261213_141807.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
