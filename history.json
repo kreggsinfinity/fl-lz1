@@ -538,5 +538,14 @@
     "duration_min": 19.79,
     "video_file": "podcast_ep60_20261213_141807.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 61,
+    "topic": "The Gentle Art of 'Slow Sensing': Feeling the Rhythm of English Beyond Words",
+    "date": "2026-12-14T15:43:59.102450",
+    "duration_sec": 1194.77,
+    "duration_min": 19.91,
+    "video_file": "podcast_ep61_20261214_152723.mp4",
+    "platform": "None"
   }
 ]
