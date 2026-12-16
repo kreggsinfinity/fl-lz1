@@ -556,5 +556,14 @@
     "duration_min": 20.49,
     "video_file": "podcast_ep62_20261215_200843.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 63,
+    "topic": "The Gentle Art of 'Slow Tracing': Mapping Your English Journey with Intention",
+    "date": "2026-12-16T12:24:08.123284",
+    "duration_sec": 1157.35,
+    "duration_min": 19.29,
+    "video_file": "podcast_ep63_20261216_121128.mp4",
+    "platform": "None"
   }
 ]
