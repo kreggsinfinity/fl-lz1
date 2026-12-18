@@ -574,5 +574,14 @@
     "duration_min": 19.25,
     "video_file": "podcast_ep64_20261217_070036.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 65,
+    "topic": "The Gentle Art of 'Slow Cultivating': Nurturing Your English Garden",
+    "date": "2026-12-18T06:33:44.064215",
+    "duration_sec": 1203.55,
+    "duration_min": 20.06,
+    "video_file": "podcast_ep65_20261218_062317.mp4",
+    "platform": "None"
   }
 ]
