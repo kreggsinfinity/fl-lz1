@@ -584,6 +584,15 @@ const PODCAST_HISTORY = [
     "duration_min": 20.06,
     "video_file": "podcast_ep65_20261218_062317.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 66,
+    "topic": "The Gentle Art of 'Slow Anchoring': Finding Your Calm English Center",
+    "date": "2026-12-19T06:12:46.497747",
+    "duration_sec": 1123.61,
+    "duration_min": 18.73,
+    "video_file": "podcast_ep66_20261219_060036.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
