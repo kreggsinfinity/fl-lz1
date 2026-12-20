@@ -593,6 +593,15 @@ const PODCAST_HISTORY = [
     "duration_min": 18.73,
     "video_file": "podcast_ep66_20261219_060036.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 67,
+    "topic": "The Music of Everyday Sounds",
+    "date": "2026-12-20T06:16:50.677016",
+    "duration_sec": 1289.33,
+    "duration_min": 21.49,
+    "video_file": "podcast_ep67_20261220_055943.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
