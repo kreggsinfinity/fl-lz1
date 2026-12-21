@@ -601,5 +601,14 @@
     "duration_min": 21.49,
     "video_file": "podcast_ep67_20261220_055943.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 68,
+    "topic": "Gratitude for the Little Things",
+    "date": "2026-12-21T07:15:40.607613",
+    "duration_sec": 1288.75,
+    "duration_min": 21.48,
+    "video_file": "podcast_ep68_20261221_070223.mp4",
+    "platform": "None"
   }
 ]
