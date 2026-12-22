@@ -611,6 +611,15 @@ const PODCAST_HISTORY = [
     "duration_min": 21.48,
     "video_file": "podcast_ep68_20261221_070223.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 69,
+    "topic": "The Gentle Art of 'Slow Following': Navigating Narratives with Calm Comprehension",
+    "date": "2026-12-22T07:37:40.089981",
+    "duration_sec": 1198.1,
+    "duration_min": 19.97,
+    "video_file": "podcast_ep69_20261222_072647.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
