@@ -619,5 +619,14 @@
     "duration_min": 19.97,
     "video_file": "podcast_ep69_20261222_072647.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 70,
+    "topic": "The Gentle Art of 'Slow Observing': Noticing the Unseen in English Conversations",
+    "date": "2026-12-23T07:15:25.996321",
+    "duration_sec": 1209.07,
+    "duration_min": 20.15,
+    "video_file": "podcast_ep70_20261223_065908.mp4",
+    "platform": "None"
   }
 ]
