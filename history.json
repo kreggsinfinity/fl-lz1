@@ -628,5 +628,14 @@
     "duration_min": 20.15,
     "video_file": "podcast_ep70_20261223_065908.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 71,
+    "topic": "The Gentle Art of 'Slow Connecting': Weaving Meaningful English Threads",
+    "date": "2026-12-24T07:31:02.849408",
+    "duration_sec": 1228.44,
+    "duration_min": 20.47,
+    "video_file": "podcast_ep71_20261224_071350.mp4",
+    "platform": "None"
   }
 ]
