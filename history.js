@@ -647,6 +647,15 @@ const PODCAST_HISTORY = [
     "duration_min": 20.48,
     "video_file": "podcast_ep72_20261225_073135.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 73,
+    "topic": "The Gentle Art of 'Slow Unfolding': Unpacking Meaning with Calm Reflection",
+    "date": "2026-12-26T07:23:39.124951",
+    "duration_sec": 1266.55,
+    "duration_min": 21.11,
+    "video_file": "podcast_ep73_20261226_070537.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
