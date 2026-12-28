@@ -665,6 +665,15 @@ const PODCAST_HISTORY = [
     "duration_min": 20.11,
     "video_file": "podcast_ep74_20261227_065746.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 75,
+    "topic": "The Gentle Art of 'Slow Breathing English': Finding Your Calm Voice in Every Word",
+    "date": "2026-12-28T08:04:36.144332",
+    "duration_sec": 1135.41,
+    "duration_min": 18.92,
+    "video_file": "podcast_ep75_20261228_075410.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
