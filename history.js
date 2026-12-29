@@ -674,6 +674,15 @@ const PODCAST_HISTORY = [
     "duration_min": 18.92,
     "video_file": "podcast_ep75_20261228_075410.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 76,
+    "topic": "The Gentle Art of 'Slow Pausing': Finding Your English Breath Between Words",
+    "date": "2026-12-29T08:10:13.408504",
+    "duration_sec": 1294.97,
+    "duration_min": 21.58,
+    "video_file": "podcast_ep76_20261229_075910.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
