@@ -683,6 +683,15 @@ const PODCAST_HISTORY = [
     "duration_min": 21.58,
     "video_file": "podcast_ep76_20261229_075910.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 77,
+    "topic": "The Gentle Art of 'Slow Gathering': Collecting English Thoughts Like Fallen Leaves",
+    "date": "2026-12-30T07:59:15.181069",
+    "duration_sec": 1169.3,
+    "duration_min": 19.49,
+    "video_file": "podcast_ep77_20261230_074611.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
