@@ -692,6 +692,15 @@ const PODCAST_HISTORY = [
     "duration_min": 19.49,
     "video_file": "podcast_ep77_20261230_074611.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 78,
+    "topic": "The Healing Power of Patience: Part 8 - Advanced Fluency",
+    "date": "2026-12-31T08:02:18.922120",
+    "duration_sec": 1294.68,
+    "duration_min": 21.58,
+    "video_file": "podcast_ep78_20261231_075110.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
