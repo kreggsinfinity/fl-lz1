@@ -700,5 +700,14 @@
     "duration_min": 21.58,
     "video_file": "podcast_ep78_20261231_075110.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 79,
+    "topic": "The Gentle Art of 'Slow Listening to Silence': Finding English Clarity in the Unspoken",
+    "date": "2027-01-01T08:13:52.071007",
+    "duration_sec": 1272.82,
+    "duration_min": 21.21,
+    "video_file": "podcast_ep79_20270101_075958.mp4",
+    "platform": "None"
   }
 ]
