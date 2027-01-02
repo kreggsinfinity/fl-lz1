@@ -710,6 +710,15 @@ const PODCAST_HISTORY = [
     "duration_min": 21.21,
     "video_file": "podcast_ep79_20270101_075958.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 80,
+    "topic": "Gratitude for the Little Things: Part 8 - Advanced Fluency",
+    "date": "2027-01-02T07:55:41.568321",
+    "duration_sec": 1285.87,
+    "duration_min": 21.43,
+    "video_file": "podcast_ep80_20270102_073815.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
